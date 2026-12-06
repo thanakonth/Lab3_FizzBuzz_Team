@@ -1,17 +1,17 @@
 public class FizzBuzz {
     public static String convert(int number) {
-        if (number % 3 == 0 && number % 5 == 0) {
-            return "FizzBuzz";
-        }
+        StringBuilder result = new StringBuilder();
 
         if (number % 3 == 0) {
-            return "Fizz";
+            result.append("Fizz");
         }
 
         if (number % 5 == 0) {
-            return "Buzz";
+            result.append("Buzz");
         }
 
-        return String.valueOf(number);
+        return result.length() == 0
+                ? String.valueOf(number)
+                : result.toString();
     }
 }
