@@ -1,5 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Hello");
+        for (int number = 1; number <= 100; number++) {
+            System.out.println(FizzBuzz.convert(number));
+        }
     }
 }
